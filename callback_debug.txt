@@ -1,0 +1,80 @@
+--- CALLBACK RUN AT 2026-06-30T09:23:17.053555 ---
+user_content: parts=[Part(
+  text="  i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T09:23:37.018441 ---
+user_content: parts=[Part(
+  text="  i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T09:29:26.303701 ---
+user_content: parts=[Part(
+  text="i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T09:29:51.811468 ---
+user_content: parts=[Part(
+  text="i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T09:39:04.858210 ---
+user_content: parts=[Part(
+  text="i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T09:43:40.837962 ---
+user_content: parts=[Part(
+  text="i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T09:44:08.650859 ---
+user_content: parts=[Part(
+  text="i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T09:44:36.254270 ---
+user_content: parts=[Part(
+  text="i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T09:50:59.657178 ---
+user_content: parts=[Part(
+  text="i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T09:51:27.499962 ---
+user_content: parts=[Part(
+  text="i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T10:03:37.696570 ---
+user_content: namespace(parts=[namespace(text='override', function_response=None)])
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T10:03:51.687468 ---
+user_content: namespace(parts=[namespace(text='', function_response=namespace(name='get_user_choice', response={'result': 'REJECT'}))])
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T10:06:35.415585 ---
+user_content: parts=[Part(
+  text="i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+
+--- CALLBACK RUN AT 2026-06-30T10:07:15.646106 ---
+user_content: parts=[Part(
+  text="i'M BOBS SMITH claim expense (CLM002)"
+)] role='user'
+messages:
+

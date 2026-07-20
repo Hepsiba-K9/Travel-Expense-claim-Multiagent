@@ -1,0 +1,19 @@
+[project]
+name = "travel-expense-agent"
+version = "0.1.0"
+description = "Multi-agent travel expense validation, reimbursement, approval, and persistence using Google ADK"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-adk[db]>=2.3.0",
+    "python-dotenv>=1.2.2",
+]
+
+[tool.setuptools]
+py-modules = ["adk_wrapper"]
+
+[project.scripts]
+adk = "adk_wrapper:main"
+
+[tool.uv]
+package = true

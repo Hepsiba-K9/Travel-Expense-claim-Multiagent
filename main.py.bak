@@ -1,0 +1,9 @@
+"""Local smoke-test entrypoint for the Travel Expense Agent."""
+
+from agents.orchestrator_agent import root_agent
+
+def main():
+    print(f"Loaded ADK root agent: {root_agent.name}")
+
+if __name__ == "__main__":
+    main()
